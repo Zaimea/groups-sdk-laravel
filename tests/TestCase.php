@@ -5,7 +5,7 @@ namespace Zaimea\SDK\Groups\Tests;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Response;
-use Illuminate\Support\Facades\Http as HttpClient;
+use GuzzleHttp\Client as HttpClient;
 use Orchestra\Testbench\TestCase as BaseTestCase;
 use Zaimea\SDK\Groups\GroupsServiceProvider;
 
