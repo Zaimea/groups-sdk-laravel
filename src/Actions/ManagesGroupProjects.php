@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupProjects
 {
@@ -14,7 +14,7 @@ trait ManagesGroupProjects
      *
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\Project
+     * @return \ZWS\Groups\SDK\Resources\Project
      */
     public function project(int $groupId, int $projectId): Project
     {
@@ -29,7 +29,7 @@ trait ManagesGroupProjects
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'title']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Project[]
+     * @return \ZWS\Groups\SDK\Resources\Project[]
      */
     public function projects($groupId, array $filters = [], int $page = 1)
     {
@@ -50,7 +50,7 @@ trait ManagesGroupProjects
      * 
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\Client[]
+     * @return \ZWS\Groups\SDK\Resources\Client[]
      */
     public function projectClients($groupId, int $projectId)
     {
@@ -94,7 +94,7 @@ trait ManagesGroupProjects
      *                          'shift_models'          => '{}',
      *                          'status'                => 1,     // 1 = activ, 0 = inactiv
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createProject(int $groupId, array $data)
     {
@@ -111,7 +111,7 @@ trait ManagesGroupProjects
      * 
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\Task[]
+     * @return \ZWS\Groups\SDK\Resources\Task[]
      */
     public function projectTasks($groupId, int $projectId)
     {
@@ -133,7 +133,7 @@ trait ManagesGroupProjects
      * 
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\User[]
+     * @return \ZWS\Groups\SDK\Resources\User[]
      */
     public function projectUsers($groupId, int $projectId)
     {
@@ -155,7 +155,7 @@ trait ManagesGroupProjects
      * 
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\Template[]
+     * @return \ZWS\Groups\SDK\Resources\Template[]
      */
     public function projectTemplates($groupId, int $projectId)
     {
@@ -196,7 +196,7 @@ trait ManagesGroupProjects
      *                          'shift_models'          => '{}',
      *                          'status'                => 1,     // 1 = activ, 0 = inactiv
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateProject(int $groupId, int $projectId, array $data)
     {
@@ -216,7 +216,7 @@ trait ManagesGroupProjects
      * @param  array  $data ['form' => [
      *                          'clients' => ['1', '2'],
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateProjectClients(int $groupId, int $projectId, array $data)
     {
@@ -236,7 +236,7 @@ trait ManagesGroupProjects
      * @param  array  $data ['form' => [
      *                          'tasks' => ['1', '2'],
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateProjectTasks(int $groupId, int $projectId, array $data)
     {
@@ -256,7 +256,7 @@ trait ManagesGroupProjects
      * @param  array  $data ['form' => [
      *                          'templates' => ['1', '2'],
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateProjectTemplates(int $groupId, int $projectId, array $data)
     {
@@ -276,7 +276,7 @@ trait ManagesGroupProjects
      * @param  array  $data ['form' => [
      *                          'users' => ['1', '2'],
      *                      ]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateProjectUsers(int $groupId, int $projectId, array $data)
     {
@@ -293,7 +293,7 @@ trait ManagesGroupProjects
      *
      * @param  int  $groupId
      * @param  int  $projectId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteProject(int $groupId, int $projectId)
     {

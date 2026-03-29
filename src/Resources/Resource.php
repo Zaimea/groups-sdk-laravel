@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Resources;
+namespace ZWS\Groups\SDK\Resources;
 
 use Illuminate\Pagination\AbstractPaginator;
-use Zaimea\SDK\Groups\SDK;
+use ZWS\Groups\SDK\SDK;
 
 #[\AllowDynamicProperties]
 class Resource
@@ -20,7 +20,7 @@ class Resource
     /**
      * The Group SDK instance.
      *
-     * @var \Zaimea\SDK\Groups\SDK|null
+     * @var \ZWS\Groups\SDK\SDK|null
      */
     protected ?SDK $sdk = null;
 

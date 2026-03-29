@@ -1,15 +1,15 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Resource;
-use Zaimea\SDK\Groups\Resources\Group;
-use Zaimea\SDK\Groups\Resources\User;
-use Zaimea\SDK\Groups\Resources\Member;
-use Zaimea\SDK\Groups\Resources\Client;
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Record;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Resource;
+use ZWS\Groups\SDK\Resources\Group;
+use ZWS\Groups\SDK\Resources\User;
+use ZWS\Groups\SDK\Resources\Member;
+use ZWS\Groups\SDK\Resources\Client;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Record;
 
 class ResourcesTest extends TestCase
 {

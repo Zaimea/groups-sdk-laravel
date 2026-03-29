@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Locking;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Locking;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupLockings
 {
@@ -14,7 +14,7 @@ trait ManagesGroupLockings
      *
      * @param  int  $groupId
      * @param  array  $data ['param' => '0 * * * *']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createLocking(int $groupId, array $data)
     {
@@ -31,7 +31,7 @@ trait ManagesGroupLockings
      *
      * @param  int  $groupId
      * @param  array  $data ['lockingId' => 1, 'param' => '0 * * * *']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateLocking(int $groupId, array $data)
     {
@@ -48,7 +48,7 @@ trait ManagesGroupLockings
      *
      * @param  int  $groupId
      * @param  int  $lockingId
-     * @return \Zaimea\SDK\Groups\Resources\Locking
+     * @return \ZWS\Groups\SDK\Resources\Locking
      */
     public function locking(int $groupId, int $lockingId): Locking
     {
@@ -61,7 +61,7 @@ trait ManagesGroupLockings
      * Get paginated group lockings.
      * @param  int  $groupId
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Locking[]
+     * @return \ZWS\Groups\SDK\Resources\Locking[]
      */
     public function lockings($groupId, int $page = 1)
     {
@@ -81,7 +81,7 @@ trait ManagesGroupLockings
      *
      * @param  int  $groupId
      * @param  int  $lockingId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteLocking(int $groupId, int $lockingId)
     {

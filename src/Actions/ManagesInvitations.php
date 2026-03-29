@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Invitation;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Invitation;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesInvitations
 {
@@ -13,7 +13,7 @@ trait ManagesInvitations
      * Accept a group member invitation.
      *
      * @param  int  $invitationId
-     * @return \Zaimea\SDK\Groups\Resources\Invitation
+     * @return \ZWS\Groups\SDK\Resources\Invitation
      */
     public function acceptMemberInvitation(int $invitationId): Invitation
     {
@@ -26,7 +26,7 @@ trait ManagesInvitations
      * Delete a group member invitation.
      *
      * @param  int  $invitationId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteMemberInvitation(int $invitationId)
     {
@@ -39,7 +39,7 @@ trait ManagesInvitations
      * Accept a group client member invitation.
      *
      * @param  int  $invitationId
-     * @return \Zaimea\SDK\Groups\Resources\Invitation
+     * @return \ZWS\Groups\SDK\Resources\Invitation
      */
     public function acceptClientInvitation(int $invitationId): Invitation
     {
@@ -52,7 +52,7 @@ trait ManagesInvitations
      * Delete the given group client member invitation.
      *
      * @param  int  $invitationId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteClientInvitation(int $invitationId)
     {

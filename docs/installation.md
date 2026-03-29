@@ -139,7 +139,7 @@ Failure to meet these requirements will throw a `RuntimeException` on boot.
 After installation, verify the SDK is working:
 
 ```php
-use Zaimea\SDK\Groups\Facades\Groups;
+use ZWS\Groups\SDK\Facades\Groups;
 
 try {
     $user = Groups::user();

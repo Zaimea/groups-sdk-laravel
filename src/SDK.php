@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups;
+namespace ZWS\Groups\SDK;
 
 use Illuminate\Pagination\AbstractPaginator;
 use GuzzleHttp\Client as HttpClient;
-use Zaimea\SDK\Groups\GroupsServiceProvider;
-use Zaimea\SDK\Groups\Resources\User;
+use ZWS\Groups\SDK\GroupsServiceProvider;
+use ZWS\Groups\SDK\Resources\User;
 
 class SDK
 {
@@ -150,7 +150,7 @@ class SDK
     /**
      * Get an authenticated user instance.
      *
-     * @return \Zaimea\SDK\Groups\Resources\User
+     * @return \ZWS\Groups\SDK\Resources\User
      */
     public function user(): User
     {

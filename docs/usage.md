@@ -18,7 +18,7 @@ This guide covers all available methods in the Zaimea Groups SDK. The SDK is org
 ## Quick Start
 
 ```php
-use Zaimea\SDK\Groups\Facades\Groups;
+use ZWS\Groups\SDK\Facades\Groups;
 
 // Get current authenticated user
 $user = Groups::user();
@@ -1061,11 +1061,11 @@ $groups = Groups::clientGroups();
 The SDK throws specific exceptions for different error scenarios:
 
 ```php
-use Zaimea\SDK\Groups\Exceptions\ValidationException;
-use Zaimea\SDK\Groups\Exceptions\NotFoundException;
-use Zaimea\SDK\Groups\Exceptions\ForbiddenException;
-use Zaimea\SDK\Groups\Exceptions\RateLimitExceededException;
-use Zaimea\SDK\Groups\Exceptions\FailedActionException;
+use ZWS\Groups\SDK\Exceptions\ValidationException;
+use ZWS\Groups\SDK\Exceptions\NotFoundException;
+use ZWS\Groups\SDK\Exceptions\ForbiddenException;
+use ZWS\Groups\SDK\Exceptions\RateLimitExceededException;
+use ZWS\Groups\SDK\Exceptions\FailedActionException;
 
 try {
     $group = Groups::group(999999);
@@ -1112,7 +1112,7 @@ $response = Groups::delete('custom/endpoint', ['id' => 123]);
 ### Working with the SDK Instance Directly
 
 ```php
-use Zaimea\SDK\Groups\SDKManager;
+use ZWS\Groups\SDK\SDKManager;
 
 // Resolve from container
 $sdk = app(SDKManager::class);
@@ -1146,7 +1146,7 @@ $timeout = Groups::getTimeout();  // 60
 The SDK includes a retry helper for operations that need polling:
 
 ```php
-use Zaimea\SDK\Groups\SDK;
+use ZWS\Groups\SDK\SDK;
 
 $sdk = new SDK($token);
 

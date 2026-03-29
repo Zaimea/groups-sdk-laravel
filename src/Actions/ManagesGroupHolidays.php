@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Holiday;
-use Zaimea\SDK\Groups\Resources\Record;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Holiday;
+use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupHolidays
 {
@@ -15,7 +15,7 @@ trait ManagesGroupHolidays
      *
      * @param  int  $groupId
      * @param  array  $data ['title' => '', 'description' => 'red', 'users' => ['1'], 'dates' => '2026-03-20, 2026-03-21']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createHoliday(int $groupId, array $data)
     {
@@ -32,7 +32,7 @@ trait ManagesGroupHolidays
      *
      * @param  int  $groupId
      * @param  int  $holidayId
-     * @return \Zaimea\SDK\Groups\Resources\Holiday
+     * @return \ZWS\Groups\SDK\Resources\Holiday
      */
     public function holiday(int $groupId, int $holidayId): Holiday
     {
@@ -46,7 +46,7 @@ trait ManagesGroupHolidays
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Holiday[]
+     * @return \ZWS\Groups\SDK\Resources\Holiday[]
      */
     public function holidays($groupId, array $filters = [], int $page = 1)
     {
@@ -67,7 +67,7 @@ trait ManagesGroupHolidays
      *
      * @param  int  $groupId
      * @param  int  $recordId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteGroupHoliday(int $groupId, int $recordId)
     {
@@ -82,7 +82,7 @@ trait ManagesGroupHolidays
      *
      * @param  int  $groupId
      * @param  int  $holidayId
-     * @return \Zaimea\SDK\Groups\Resources\Record
+     * @return \ZWS\Groups\SDK\Resources\Record
      */
     public function memberHoliday(int $groupId, int $holidayId): Record
     {
@@ -96,7 +96,7 @@ trait ManagesGroupHolidays
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Record[]
      */
     public function memberHolidays($groupId, array $filters = [], int $page = 1)
     {
@@ -117,7 +117,7 @@ trait ManagesGroupHolidays
      *
      * @param  int  $groupId
      * @param  int  $recordId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteHolidayMember(int $groupId, int $recordId)
     {

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Member;
-use Zaimea\SDK\Groups\Resources\Response;
-use Zaimea\SDK\Groups\Resources\Role;
+use ZWS\Groups\SDK\Resources\Member;
+use ZWS\Groups\SDK\Resources\Response;
+use ZWS\Groups\SDK\Resources\Role;
 
 trait ManagesGroupMembers
 {
@@ -15,7 +15,7 @@ trait ManagesGroupMembers
      *
      * @param  int  $groupId
      * @param  int  $memberId
-     * @return \Zaimea\SDK\Groups\Resources\Member
+     * @return \ZWS\Groups\SDK\Resources\Member
      */
     public function member(int $groupId, int $memberId): Member
     {
@@ -30,7 +30,7 @@ trait ManagesGroupMembers
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id ']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Member[]
+     * @return \ZWS\Groups\SDK\Resources\Member[]
      */
     public function members($groupId, array $filters = [], int $page = 1)
     {
@@ -66,7 +66,7 @@ trait ManagesGroupMembers
      *                          ],
      *                          'status' => 1
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createMember(int $groupId, array $data)
     {
@@ -94,7 +94,7 @@ trait ManagesGroupMembers
      *                          ], 
      *                          'status' => ''
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateMember(int $groupId, array $data)
     {
@@ -111,7 +111,7 @@ trait ManagesGroupMembers
      * 
      * @param  int  $groupId
      * @param  array  $data ['memberId' => 1, 'role' => 'member']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateMemberRole(int $groupId, array $data)
     {
@@ -128,7 +128,7 @@ trait ManagesGroupMembers
      *
      * @param  int  $groupId
      * @param  int  $memberId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteMember(int $groupId, int $memberId)
     {
@@ -144,7 +144,7 @@ trait ManagesGroupMembers
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'key / name / permissions / description / created_at']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Role[]
+     * @return \ZWS\Groups\SDK\Resources\Role[]
      */
     public function memberRoles($groupId, array $filters = [], int $page = 1)
     {

@@ -1,13 +1,13 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Response;
 use GuzzleHttp\Client as HttpClient;
 use Orchestra\Testbench\TestCase as BaseTestCase;
-use Zaimea\SDK\Groups\GroupsServiceProvider;
+use ZWS\Groups\SDK\GroupsServiceProvider;
 
 abstract class TestCase extends BaseTestCase
 {

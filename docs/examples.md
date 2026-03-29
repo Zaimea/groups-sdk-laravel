@@ -25,7 +25,7 @@ This page contains practical, real-world examples of using the Zaimea Groups SDK
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use Zaimea\SDK\Groups\Facades\Groups;
+use ZWS\Groups\SDK\Facades\Groups;
 
 class GroupController extends Controller
 {
@@ -45,8 +45,8 @@ class GroupController extends Controller
 
 namespace App\Services;
 
-use Zaimea\SDK\Groups\Facades\Groups;
-use Zaimea\SDK\Groups\Exceptions\ValidationException;
+use ZWS\Groups\SDK\Facades\Groups;
+use ZWS\Groups\SDK\Exceptions\ValidationException;
 
 class GroupService
 {
@@ -516,7 +516,7 @@ public function clearGroupCache($groupId)
 ### Handling Rate Limits
 
 ```php
-use Zaimea\SDK\Groups\Exceptions\RateLimitExceededException;
+use ZWS\Groups\SDK\Exceptions\RateLimitExceededException;
 
 public function safeApiCall($callback, $maxRetries = 3)
 {
@@ -584,7 +584,7 @@ public function syncMembersInChunks($groupId, $members)
 
 namespace App\Listeners;
 
-use Zaimea\SDK\Groups\Facades\Groups;
+use ZWS\Groups\SDK\Facades\Groups;
 use App\Events\GroupSettingsChanged;
 
 class SyncGroupSettings
@@ -621,8 +621,8 @@ class SyncGroupSettings
 namespace Tests\Feature;
 
 use Tests\TestCase;
-use Zaimea\SDK\Groups\Facades\Groups;
-use Zaimea\SDK\Groups\SDKManager;
+use ZWS\Groups\SDK\Facades\Groups;
+use ZWS\Groups\SDK\SDKManager;
 
 class GroupControllerTest extends TestCase
 {

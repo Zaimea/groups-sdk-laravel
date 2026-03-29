@@ -1,10 +1,10 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Response;
 
 class ProjectsActionsTest extends TestCase
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Resources;
+namespace ZWS\Groups\SDK\Resources;
 
-use Zaimea\SDK\Groups\Resources\Resource;
+use ZWS\Groups\SDK\Resources\Resource;
 
 class User extends Resource
 {

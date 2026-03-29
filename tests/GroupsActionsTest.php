@@ -1,11 +1,11 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Group;
-use Zaimea\SDK\Groups\Resources\GroupMount;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Group;
+use ZWS\Groups\SDK\Resources\GroupMount;
+use ZWS\Groups\SDK\Resources\Response;
 
 class GroupsActionsTest extends TestCase
 {

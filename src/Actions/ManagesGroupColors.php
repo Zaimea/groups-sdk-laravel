@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Color;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Color;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupColors
 {
@@ -14,7 +14,7 @@ trait ManagesGroupColors
      *
      * @param  int  $groupId
      * @param  int  $colorId
-     * @return \Zaimea\SDK\Groups\Resources\Color
+     * @return \ZWS\Groups\SDK\Resources\Color
      */
     public function color(int $groupId, int $colorId)
     {
@@ -27,7 +27,7 @@ trait ManagesGroupColors
      * Get the collection of group colors.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Color[]
+     * @return \ZWS\Groups\SDK\Resources\Color[]
      */
     public function colors(int $groupId)
     {
@@ -42,7 +42,7 @@ trait ManagesGroupColors
      *
      * @param  int  $groupId
      * @param  array $data ['name' => '', 'color_licht' => 'red', 'color_licht_value' => 200, 'color_dark' => 'red', 'color_dark_value' => 400]
-     * @return \Zaimea\SDK\Groups\Resources\Color
+     * @return \ZWS\Groups\SDK\Resources\Color
      */
     public function createColor(int $groupId, array $data)
     {
@@ -61,7 +61,7 @@ trait ManagesGroupColors
      * 
      * @param  int   $groupId
      * @param  array $data ['colorId' => '', 'name'=> '', 'color_licht' => 'red', 'color_licht_value' => 200, 'color_dark' => 'red', 'color_dark_value' => 400]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateColor(int $groupId, array $data)
     {
@@ -81,7 +81,7 @@ trait ManagesGroupColors
      *
      * @param  int  $groupId
      * @param  int  $colorId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteColor(int $groupId, int $colorId)
     {

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Template;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Template;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupTemplates
 {
@@ -15,7 +15,7 @@ trait ManagesGroupTemplates
      *
      * @param  int  $groupId
      * @param  int  $templateId
-     * @return \Zaimea\SDK\Groups\Resources\Template
+     * @return \ZWS\Groups\SDK\Resources\Template
      */
     public function template(int $groupId, int $templateId): Template
     {
@@ -30,7 +30,7 @@ trait ManagesGroupTemplates
      * @param  int  $groupId
      * @param  array  $filters = ['search' => 'title / description / created at']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Template[]
+     * @return \ZWS\Groups\SDK\Resources\Template[]
      */
     public function templates($groupId, array $filters = [], int $page = 1)
     {
@@ -57,7 +57,7 @@ trait ManagesGroupTemplates
      *                          'projects'    => [1,2],  // projects Ids
      *                          'status'      => 1,      // 1 = activ, 0 = inactiv
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createProjectTemplate(int $groupId, array $data)
     {
@@ -74,7 +74,7 @@ trait ManagesGroupTemplates
      * 
      * @param  int  $groupId
      * @param  int  $templateId
-     * @return \Zaimea\SDK\Groups\Resources\Project[]
+     * @return \ZWS\Groups\SDK\Resources\Project[]
      */
     public function templateProjects($groupId, int $templateId)
     {
@@ -100,7 +100,7 @@ trait ManagesGroupTemplates
      *                          'content'     => 'content',
      *                          'status'      => 1,  // 1 = activ, 0 = inactiv
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateTemplate(int $groupId, int $templateId, array $data)
     {
@@ -118,7 +118,7 @@ trait ManagesGroupTemplates
      * @param  int  $groupId
      * @param  int  $templateId
      * @param  array  $data ['projects' => ['1', '2']]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateTemplateProjects(int $groupId, int $templateId, array $data)
     {
@@ -135,7 +135,7 @@ trait ManagesGroupTemplates
      *
      * @param  int  $groupId
      * @param  int  $templateId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteTemplate(int $groupId, int $templateId)
     {

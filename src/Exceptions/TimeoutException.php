@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Exceptions;
+namespace ZWS\Groups\SDK\Exceptions;
 
 use Exception;
 

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups;
+namespace ZWS\Groups\SDK;
 
 use GuzzleHttp\Client as HttpClient;
 use Illuminate\Support\Traits\ForwardsCalls;
-use Zaimea\SDK\Groups\SDK;
+use ZWS\Groups\SDK\SDK;
 
 /**
- * @mixin \Zaimea\SDK\Groups\SDK
+ * @mixin \ZWS\Groups\SDK\SDK
  */
 class SDKManager
 {
@@ -18,7 +18,7 @@ class SDKManager
     /**
      * The SDK instance.
      *
-     * @var \Zaimea\SDK\Groups\SDK
+     * @var \ZWS\Groups\SDK\SDK
      */
     protected SDK $sdk;
 

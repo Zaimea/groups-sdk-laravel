@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Resource;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Resource;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupReports
 {
@@ -13,7 +13,7 @@ trait ManagesGroupReports
      * Get a group report fields instance.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Resource
+     * @return \ZWS\Groups\SDK\Resources\Resource
      */
     public function reportFields(int $groupId): Resource
     {
@@ -50,7 +50,7 @@ trait ManagesGroupReports
      *                              'groupBy'       => 'date', // "user" / "project" / "client"
      *                          ]
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function reportGenerate(int $groupId, array $data): Response
     {

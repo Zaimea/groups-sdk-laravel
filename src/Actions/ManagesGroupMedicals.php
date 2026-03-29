@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Record;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupMedicals
 {
@@ -14,7 +14,7 @@ trait ManagesGroupMedicals
      *
      * @param  int  $groupId
      * @param  array  $data ['title' => '', 'notes' => '', 'dates' => '2026-03-21, 2026-03-22']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createMedical(int $groupId, array $data)
     {
@@ -31,7 +31,7 @@ trait ManagesGroupMedicals
      *
      * @param  int  $groupId
      * @param  int  $medicalId
-     * @return \Zaimea\SDK\Groups\Resources\Record
+     * @return \ZWS\Groups\SDK\Resources\Record
      */
     public function medical(int $groupId, int $medicalId): Record
     {
@@ -45,7 +45,7 @@ trait ManagesGroupMedicals
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id / date / title']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Record[]
      */
     public function medicals($groupId, array $filters = [], int $page = 1)
     {
@@ -67,7 +67,7 @@ trait ManagesGroupMedicals
      * @param  int  $groupId
      * @param  int  $medicalId
      * @param  string  $actionType  'approve' / 'disapprove'
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateMedical(int $groupId, int $medicalId, string $actionType)
     {
@@ -107,7 +107,7 @@ trait ManagesGroupMedicals
      *
      * @param  int  $groupId
      * @param  int  $medicalId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteMedical(int $groupId, int $medicalId)
     {

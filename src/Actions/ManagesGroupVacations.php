@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Record;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupVacations
 {
@@ -14,7 +14,7 @@ trait ManagesGroupVacations
      *
      * @param  int  $groupId
      * @param  array  $data ['title' => '', 'notes' => '', 'dates' => '2026-03-21, 2026-03-22']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createVacation(int $groupId, array $data)
     {
@@ -31,7 +31,7 @@ trait ManagesGroupVacations
      *
      * @param  int  $groupId
      * @param  int  $vacationId
-     * @return \Zaimea\SDK\Groups\Resources\Record
+     * @return \ZWS\Groups\SDK\Resources\Record
      */
     public function vacation(int $groupId, int $vacationId): Record
     {
@@ -45,7 +45,7 @@ trait ManagesGroupVacations
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id, date, title']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Record[]
      */
     public function vacations($groupId, array $filters = [], int $page = 1)
     {
@@ -67,7 +67,7 @@ trait ManagesGroupVacations
      * @param  int  $groupId
      * @param  int  $vacationId
      * @param  string  $actionType  'approve' / 'disapprove'
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateVacation(int $groupId, int $vacationId, string $actionType)
     {
@@ -83,7 +83,7 @@ trait ManagesGroupVacations
      *
      * @param  int  $groupId
      * @param  int  $vacationId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function approveVacation(int $groupId, int $vacationId)
     {
@@ -95,7 +95,7 @@ trait ManagesGroupVacations
      *
      * @param  int  $groupId
      * @param  int  $vacationId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function disapproveVacation(int $groupId, int $vacationId)
     {
@@ -107,7 +107,7 @@ trait ManagesGroupVacations
      *
      * @param  int  $groupId
      * @param  int  $vacationId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteVacation(int $groupId, int $vacationId)
     {

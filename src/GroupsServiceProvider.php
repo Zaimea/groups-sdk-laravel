@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups;
+namespace ZWS\Groups\SDK;
 
 use Illuminate\Support\ServiceProvider;
-use Zaimea\SDK\Groups\Support\ProductionSecurityChecks;
-use Zaimea\SDK\Groups\SDKManager;
+use ZWS\Groups\SDK\Support\ProductionSecurityChecks;
+use ZWS\Groups\SDK\SDKManager;
 
 /**
  * Zaimea Groups SDK for PHP service provider for Laravel applications

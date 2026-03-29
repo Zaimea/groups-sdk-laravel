@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups;
+namespace ZWS\Groups\SDK;
 
 use Exception;
 use Psr\Http\Message\ResponseInterface;
-use Zaimea\SDK\Groups\Exceptions\FailedActionException;
-use Zaimea\SDK\Groups\Exceptions\ForbiddenException;
-use Zaimea\SDK\Groups\Exceptions\NotFoundException;
-use Zaimea\SDK\Groups\Exceptions\RateLimitExceededException;
-use Zaimea\SDK\Groups\Exceptions\TimeoutException;
-use Zaimea\SDK\Groups\Exceptions\ValidationException;
-use Zaimea\SDK\Groups\Support\SecurityAudit;
+use ZWS\Groups\SDK\Exceptions\FailedActionException;
+use ZWS\Groups\SDK\Exceptions\ForbiddenException;
+use ZWS\Groups\SDK\Exceptions\NotFoundException;
+use ZWS\Groups\SDK\Exceptions\RateLimitExceededException;
+use ZWS\Groups\SDK\Exceptions\TimeoutException;
+use ZWS\Groups\SDK\Exceptions\ValidationException;
+use ZWS\Groups\SDK\Support\SecurityAudit;
 
 trait MakesHttpRequests
 {
@@ -107,11 +107,11 @@ trait MakesHttpRequests
      * @return void
      *
      * @throws \Exception
-     * @throws \Zaimea\SDK\Groups\Exceptions\FailedActionException
-     * @throws \Zaimea\SDK\Groups\Exceptions\ForbiddenException
-     * @throws \Zaimea\SDK\Groups\Exceptions\NotFoundException
-     * @throws \Zaimea\SDK\Groups\Exceptions\ValidationException
-     * @throws \Zaimea\SDK\Groups\Exceptions\RateLimitExceededException
+     * @throws \ZWS\Groups\SDK\Exceptions\FailedActionException
+     * @throws \ZWS\Groups\SDK\Exceptions\ForbiddenException
+     * @throws \ZWS\Groups\SDK\Exceptions\NotFoundException
+     * @throws \ZWS\Groups\SDK\Exceptions\ValidationException
+     * @throws \ZWS\Groups\SDK\Exceptions\RateLimitExceededException
      */
     protected function handleRequestError(ResponseInterface $response)
     {
@@ -150,7 +150,7 @@ trait MakesHttpRequests
      * @param  int  $sleep
      * @return mixed
      *
-     * @throws \Zaimea\SDK\Groups\Exceptions\TimeoutException
+     * @throws \ZWS\Groups\SDK\Exceptions\TimeoutException
      */
     public function retry($timeout, $callback, $sleep = 5)
     {

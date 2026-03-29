@@ -1,13 +1,13 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\Exceptions\ValidationException;
-use Zaimea\SDK\Groups\Exceptions\NotFoundException;
-use Zaimea\SDK\Groups\Exceptions\ForbiddenException;
-use Zaimea\SDK\Groups\Exceptions\FailedActionException;
-use Zaimea\SDK\Groups\Exceptions\RateLimitExceededException;
-use Zaimea\SDK\Groups\Exceptions\TimeoutException;
+use ZWS\Groups\SDK\Exceptions\ValidationException;
+use ZWS\Groups\SDK\Exceptions\NotFoundException;
+use ZWS\Groups\SDK\Exceptions\ForbiddenException;
+use ZWS\Groups\SDK\Exceptions\FailedActionException;
+use ZWS\Groups\SDK\Exceptions\RateLimitExceededException;
+use ZWS\Groups\SDK\Exceptions\TimeoutException;
 
 class ExceptionsTest extends TestCase
 {

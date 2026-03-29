@@ -1,6 +1,6 @@
 <?php
 
-use Zaimea\SDK\Groups\GroupsServiceProvider;
+use ZWS\Groups\SDK\GroupsServiceProvider;
 
 return [
     /*

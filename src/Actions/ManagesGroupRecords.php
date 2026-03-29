@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Record;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupRecords
 {
@@ -14,7 +14,7 @@ trait ManagesGroupRecords
      *
      * @param  int  $groupId
      * @param  int  $recordId
-     * @return \Zaimea\SDK\Groups\Resources\Record
+     * @return \ZWS\Groups\SDK\Resources\Record
      */
     public function record(int $groupId, int $recordId): Record
     {
@@ -29,7 +29,7 @@ trait ManagesGroupRecords
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id / scheduled or title', 'users' => ['1'], 'start' => 'YYYY-MM-DD', 'end' => 'YYYY-MM-DD']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Record[]
      */
     public function records($groupId, array $filters = [], int $page = 1)
     {
@@ -56,7 +56,7 @@ trait ManagesGroupRecords
      *                              'for' => 'projects / tasks / clients / none', 
      *                              'decimal' => boolean
      *                          ]
-     * @return \Zaimea\SDK\Groups\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Record[]
      */
     public function recordsAggregate(int $groupId, array $filters = [])
     {
@@ -99,7 +99,7 @@ trait ManagesGroupRecords
      * @param  int  $groupId
      * @param  int  $recordId
      * @param  string  $actionType  'approve' / 'disapprove'
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateRecord(int $groupId, int $recordId, string $actionType)
     {
@@ -139,7 +139,7 @@ trait ManagesGroupRecords
      *
      * @param  int  $groupId
      * @param  int  $recordId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteRecord(int $groupId, int $recordId)
     {

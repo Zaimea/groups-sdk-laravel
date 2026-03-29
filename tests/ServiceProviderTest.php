@@ -1,11 +1,11 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\Facades\Groups;
-use Zaimea\SDK\Groups\GroupsServiceProvider;
-use Zaimea\SDK\Groups\SDKManager;
-use Zaimea\SDK\Groups\Support\ProductionSecurityChecks;
+use ZWS\Groups\SDK\Facades\Groups;
+use ZWS\Groups\SDK\GroupsServiceProvider;
+use ZWS\Groups\SDK\SDKManager;
+use ZWS\Groups\SDK\Support\ProductionSecurityChecks;
 use Illuminate\Support\Facades\Cache;
 
 class ServiceProviderTest extends TestCase

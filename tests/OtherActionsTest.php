@@ -1,14 +1,14 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Locking;
-use Zaimea\SDK\Groups\Resources\Color;
-use Zaimea\SDK\Groups\Resources\Count;
-use Zaimea\SDK\Groups\Resources\Resource;
-use Zaimea\SDK\Groups\Resources\Response;
-use Zaimea\SDK\Groups\Resources\MonthlyQuotas;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Locking;
+use ZWS\Groups\SDK\Resources\Color;
+use ZWS\Groups\SDK\Resources\Count;
+use ZWS\Groups\SDK\Resources\Resource;
+use ZWS\Groups\SDK\Resources\Response;
+use ZWS\Groups\SDK\Resources\MonthlyQuotas;
 
 class OtherActionsTest extends TestCase
 {

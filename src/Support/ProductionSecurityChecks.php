@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Support;
+namespace ZWS\Groups\SDK\Support;
 
 use RuntimeException;
 

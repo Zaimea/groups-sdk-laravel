@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Count;
+use ZWS\Groups\SDK\Resources\Count;
 
 trait ManagesGroupCounts
 {
     /**
      * Get Employees counted.
      *
-     * @return \Zaimea\SDK\Groups\Resources\Count
+     * @return \ZWS\Groups\SDK\Resources\Count
      */
     public function countEmployees()
     {
@@ -23,7 +23,7 @@ trait ManagesGroupCounts
     /**
      * Get Groups counted.
      *
-     * @return \Zaimea\SDK\Groups\Resources\Count
+     * @return \ZWS\Groups\SDK\Resources\Count
      */
     public function countGroups()
     {
@@ -35,7 +35,7 @@ trait ManagesGroupCounts
     /**
      * Get Hours counted.
      *
-     * @return \Zaimea\SDK\Groups\Resources\Count
+     * @return \ZWS\Groups\SDK\Resources\Count
      */
     public function countHours()
     {

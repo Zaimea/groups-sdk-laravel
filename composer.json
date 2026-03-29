@@ -1,5 +1,5 @@
 {
-    "name": "zaimea/groups-sdk-laravel",
+    "name": "zws/groups-sdk-laravel",
     "license": "MIT",
     "homepage": "https://zaimea.com",
     "description": "SDK Package for including the Zaimea Groups API",
@@ -32,12 +32,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Zaimea\\SDK\\Groups\\": "src/"
+            "ZWS\\Groups\\SDK\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Zaimea\\SDK\\Groups\\Tests\\": "tests/"
+            "ZWS\\Groups\\SDK\\Tests\\": "tests/"
         }
     },
     "extra": {
@@ -46,7 +46,7 @@
         },
         "laravel": {
             "providers": [
-                "Zaimea\\SDK\\Groups\\GroupsServiceProvider"
+                "ZWS\\Groups\\SDK\\GroupsServiceProvider"
             ]
         }
     },

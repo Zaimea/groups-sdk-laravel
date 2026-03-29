@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Client;
-use Zaimea\SDK\Groups\Resources\ClientMember;
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Response;
-use Zaimea\SDK\Groups\Resources\Role;
+use ZWS\Groups\SDK\Resources\Client;
+use ZWS\Groups\SDK\Resources\ClientMember;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Response;
+use ZWS\Groups\SDK\Resources\Role;
 
 trait ManagesGroupClients
 {
@@ -17,7 +17,7 @@ trait ManagesGroupClients
      *
      * @param  int  $groupId
      * @param  int  $clientId
-     * @return \Zaimea\SDK\Groups\Resources\Client
+     * @return \ZWS\Groups\SDK\Resources\Client
      */
     public function client(int $groupId, int $clientId): Client
     {
@@ -32,7 +32,7 @@ trait ManagesGroupClients
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'client name']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Client[]
+     * @return \ZWS\Groups\SDK\Resources\Client[]
      */
     public function clients(int $groupId, array $filters = [], int $page = 1)
     {
@@ -54,7 +54,7 @@ trait ManagesGroupClients
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'client id']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\ClientMember[]
+     * @return \ZWS\Groups\SDK\Resources\ClientMember[]
      */
     public function clientMembers(int $groupId, array $filters = [], int $page = 1)
     {
@@ -74,7 +74,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  array  $data ['email' => '', 'role' => '', 'clientId' => int, 'status' => int]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createClientMember(int $groupId, array $data)
     {
@@ -91,7 +91,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  array  $data ['client_name' => '', 'client_address' => '', 'projectBinds' => [1,2,3], 'status' => 1]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createClient(int $groupId, array $data)
     {
@@ -109,7 +109,7 @@ trait ManagesGroupClients
      * @param  int  $groupId
      * @param  int  $clientId
      * @param  array  $data ['client_name' => '', 'client_address' => '', 'projects' => '1,2', 'status' => 1]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateClient(int $groupId, int $clientId, array $data)
     {
@@ -126,7 +126,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  array  $data ['memberId' => '', 'clientId' => '', 'status' => 1]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateClientMember(int $groupId, array $data)
     {
@@ -143,7 +143,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  array  $data ['clientId' => '', 'projects' => [1,2,3]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateClientProjects(int $groupId, array $data)
     {
@@ -160,7 +160,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  array  $data ['memberId' => '', 'role' => 'client']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateClientRole(int $groupId, array $data)
     {
@@ -177,7 +177,7 @@ trait ManagesGroupClients
      *
      * @param  int  $groupId
      * @param  int  $memberId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function leaveClientMember(int $groupId, int $memberId)
     {
@@ -192,7 +192,7 @@ trait ManagesGroupClients
      *
      * @param  int  $groupId
      * @param  int  $memberId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function removeClientMember(int $groupId, int $memberId)
     {
@@ -207,7 +207,7 @@ trait ManagesGroupClients
      *
      * @param  int  $groupId
      * @param  int  $userId
-     * @return \Zaimea\SDK\Groups\Resources\ClientMember
+     * @return \ZWS\Groups\SDK\Resources\ClientMember
      */
     public function clientMember(int $groupId, int $userId): ClientMember
     {
@@ -221,7 +221,7 @@ trait ManagesGroupClients
      *
      * @param  int  $groupId
      * @param  int  $clientId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteClient(int $groupId, int $clientId)
     {
@@ -236,7 +236,7 @@ trait ManagesGroupClients
      * 
      * @param  int  $groupId
      * @param  int  $clientId
-     * @return \Zaimea\SDK\Groups\Resources\Project[]
+     * @return \ZWS\Groups\SDK\Resources\Project[]
      */
     public function clientProjects(int $groupId, int $clientId)
     {
@@ -255,7 +255,7 @@ trait ManagesGroupClients
      * Get paginated group client roles.
      * 
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Role[]
+     * @return \ZWS\Groups\SDK\Resources\Role[]
      */
     public function clientRoles(int $groupId)
     {

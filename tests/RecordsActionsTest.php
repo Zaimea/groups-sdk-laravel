@@ -1,11 +1,11 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Record;
-use Zaimea\SDK\Groups\Resources\Resource;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Resource;
+use ZWS\Groups\SDK\Resources\Response;
 
 class RecordsActionsTest extends TestCase
 {

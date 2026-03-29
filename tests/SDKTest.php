@@ -1,14 +1,14 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\SDKManager;
-use Zaimea\SDK\Groups\Resources\User;
-use Zaimea\SDK\Groups\Resources\Group;
-use Zaimea\SDK\Groups\Exceptions\NotFoundException;
-use Zaimea\SDK\Groups\Exceptions\ValidationException;
-use Zaimea\SDK\Groups\Exceptions\RateLimitExceededException;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\SDKManager;
+use ZWS\Groups\SDK\Resources\User;
+use ZWS\Groups\SDK\Resources\Group;
+use ZWS\Groups\SDK\Exceptions\NotFoundException;
+use ZWS\Groups\SDK\Exceptions\ValidationException;
+use ZWS\Groups\SDK\Exceptions\RateLimitExceededException;
 
 class SDKTest extends TestCase
 {
@@ -148,14 +148,14 @@ class SDKTest extends TestCase
             
             $this->assertEquals(['success' => true], $result);
             $this->assertEquals(2, $callCount);
-        } catch (\Zaimea\SDK\Groups\Exceptions\TimeoutException $e) {
+        } catch (\ZWS\Groups\SDK\Exceptions\TimeoutException $e) {
             $this->fail('Should not throw timeout exception when callback succeeds');
         }
     }
 
     public function test_retry_throws_timeout_exception()
     {
-        $this->expectException(\Zaimea\SDK\Groups\Exceptions\TimeoutException::class);
+        $this->expectException(\ZWS\Groups\SDK\Exceptions\TimeoutException::class);
         
         $sdk = new SDK('test_key');
         

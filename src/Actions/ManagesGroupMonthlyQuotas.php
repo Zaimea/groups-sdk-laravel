@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\MonthlyQuotas;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\MonthlyQuotas;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupMonthlyQuotas
 {
@@ -14,7 +14,7 @@ trait ManagesGroupMonthlyQuotas
      *
      * @param  int  $groupId
      * @param  array  $data ['year' => 2026]
-     * @return \Zaimea\SDK\Groups\Resources\MonthlyQuotas
+     * @return \ZWS\Groups\SDK\Resources\MonthlyQuotas
      */
     public function monthlyQuotas(int $groupId, array $data): MonthlyQuotas
     {
@@ -35,7 +35,7 @@ trait ManagesGroupMonthlyQuotas
      * @param  int  $groupId
      *                                                                                   "1" = Month     "2" = Month
      * @param  array  $data ['workday_minutes' => '07:00', 'year' => 2026, 'minutes' => ["1" => "06:00", "2" => "07:00"]]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateOrCreateMonthlyQuotas(int $groupId, array $data)
     {

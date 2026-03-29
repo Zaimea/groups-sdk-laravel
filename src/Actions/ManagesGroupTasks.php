@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Project;
-use Zaimea\SDK\Groups\Resources\Task;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Project;
+use ZWS\Groups\SDK\Resources\Task;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupTasks
 {
@@ -15,7 +15,7 @@ trait ManagesGroupTasks
      *
      * @param  int  $groupId
      * @param  int  $taskId
-     * @return \Zaimea\SDK\Groups\Resources\Task
+     * @return \ZWS\Groups\SDK\Resources\Task
      */
     public function task(int $groupId, int $taskId): Task
     {
@@ -30,7 +30,7 @@ trait ManagesGroupTasks
      * @param  int  $groupId
      * @param  array  $filters = ['search' => 'title / description / created at']
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Task[]
+     * @return \ZWS\Groups\SDK\Resources\Task[]
      */
     public function tasks($groupId, array $filters = [], int $page = 1)
     {
@@ -56,7 +56,7 @@ trait ManagesGroupTasks
      *                          'projects'    => [1,2],  // projects Ids
      *                          'status'      => 1,      // 1 = activ, 0 = inactiv
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function createProjectTask(int $groupId, array $data)
     {
@@ -73,7 +73,7 @@ trait ManagesGroupTasks
      * 
      * @param  int  $groupId
      * @param  int  $taskId
-     * @return \Zaimea\SDK\Groups\Resources\Project[]
+     * @return \ZWS\Groups\SDK\Resources\Project[]
      */
     public function taskProjects($groupId, int $taskId)
     {
@@ -98,7 +98,7 @@ trait ManagesGroupTasks
      *                          'description' => 'description',
      *                          'status'      => 1,  // 1 = activ, 0 = inactiv
      *                      ]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateTask(int $groupId, int $taskId, array $data)
     {
@@ -116,7 +116,7 @@ trait ManagesGroupTasks
      * @param  int  $groupId
      * @param  int  $taskId
      * @param  array  $data ['projects' => ['1', '2']]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateTaskProjects(int $groupId, int $taskId, array $data)
     {
@@ -133,7 +133,7 @@ trait ManagesGroupTasks
      *
      * @param  int  $groupId
      * @param  int  $taskId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteTask(int $groupId, int $taskId)
     {

@@ -1,12 +1,12 @@
 <?php
 
-namespace Zaimea\SDK\Groups\Tests;
+namespace ZWS\Groups\SDK\Tests;
 
-use Zaimea\SDK\Groups\SDK;
-use Zaimea\SDK\Groups\Resources\Invitation;
-use Zaimea\SDK\Groups\Resources\Task;
-use Zaimea\SDK\Groups\Resources\Template;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\SDK;
+use ZWS\Groups\SDK\Resources\Invitation;
+use ZWS\Groups\SDK\Resources\Task;
+use ZWS\Groups\SDK\Resources\Template;
+use ZWS\Groups\SDK\Resources\Response;
 
 class InvitationsTasksTemplatesTest extends TestCase
 {

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Group;
-use Zaimea\SDK\Groups\Resources\Record;
+use ZWS\Groups\SDK\Resources\Group;
+use ZWS\Groups\SDK\Resources\Record;
 
 trait ManagesClients
 {
@@ -17,7 +17,7 @@ trait ManagesClients
      *                           'groups' => ['',''], 'start' => '', 'end' => ''
      *                         ]
      * @param  int  $page
-     * @return \Zaimea\SDK\Groups\Resources\Member[]
+     * @return \ZWS\Groups\SDK\Resources\Member[]
      */
     public function clientRecords(array $filters = [], int $page = 1)
     {
@@ -35,7 +35,7 @@ trait ManagesClients
     /**
      * Get client groups.
      *
-     * @return \Zaimea\SDK\Groups\Resources\Group[]
+     * @return \ZWS\Groups\SDK\Resources\Group[]
      */
     public function clientGroups()
     {

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Zaimea\SDK\Groups\Actions;
+namespace ZWS\Groups\SDK\Actions;
 
-use Zaimea\SDK\Groups\Resources\Group;
-use Zaimea\SDK\Groups\Resources\GroupMount;
-use Zaimea\SDK\Groups\Resources\Response;
+use ZWS\Groups\SDK\Resources\Group;
+use ZWS\Groups\SDK\Resources\GroupMount;
+use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroups
 {
@@ -14,7 +14,7 @@ trait ManagesGroups
      * Get a group instance.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Group
+     * @return \ZWS\Groups\SDK\Resources\Group
      */
     public function group($groupId)
     {
@@ -27,7 +27,7 @@ trait ManagesGroups
     /**
      * Get the collection of groups.
      *
-     * @return \Zaimea\SDK\Groups\Resources\Group[]
+     * @return \ZWS\Groups\SDK\Resources\Group[]
      */
     public function groups()
     {
@@ -41,7 +41,7 @@ trait ManagesGroups
      * Get a group data.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\GroupMount
+     * @return \ZWS\Groups\SDK\Resources\GroupMount
      */
     public function mountGroup($groupId)
     {
@@ -55,7 +55,7 @@ trait ManagesGroups
      * Set user the current group.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function setCurrentGroup($groupId)
     {
@@ -69,7 +69,7 @@ trait ManagesGroups
      *
      * @param  array $data ['name' => '']
      * @param  bool  $wait
-     * @return \Zaimea\SDK\Groups\Resources\Group
+     * @return \ZWS\Groups\SDK\Resources\Group
      */
     public function createGroup(array $data, $wait = true)
     {
@@ -91,7 +91,7 @@ trait ManagesGroups
      *
      * @param  int   $groupId
      * @param  array $data ['name'=> '', 'description' => '']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateGroup(int $groupId, array $data)
     {
@@ -111,7 +111,7 @@ trait ManagesGroups
      * 
      * @param  int   $groupId
      * @param  array $data ['phone'=> '', 'adress' => '', 'zip' => '', 'city' => '', 'country' => '']
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateGroupDetails(int $groupId, array $data)
     {
@@ -134,7 +134,7 @@ trait ManagesGroups
      *                      'tracking_mode' => '', 'record_type' => '', 'template_sign' => '',
      *                      'pluginsSelected' => '', 'configsSelected' => '', 'projectRequired' => '']
      * @param  bool  $wait
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function updateGroupSettings(int $groupId, array $data)
     {
@@ -154,7 +154,7 @@ trait ManagesGroups
      * 
      * @param  int   $groupId
      * @param  array $data ['password'=> '', 'email' => '',]
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function transferGroup(int $groupId, array $data)
     {
@@ -173,7 +173,7 @@ trait ManagesGroups
      * Delete the given group.
      *
      * @param  int  $groupId
-     * @return \Zaimea\SDK\Groups\Resources\Response
+     * @return \ZWS\Groups\SDK\Resources\Response
      */
     public function deleteGroup($groupId)
     {
