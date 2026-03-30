@@ -5,14 +5,17 @@ declare(strict_types=1);
 namespace ZWS\Groups\SDK;
 
 use Illuminate\Support\ServiceProvider;
-use ZWS\Groups\SDK\Support\ProductionSecurityChecks;
 use ZWS\Groups\SDK\SDKManager;
+use ZWS\Groups\SDK\Support\AccountsTokenChecks;
+use ZWS\Groups\SDK\Support\ProductionSecurityChecks;
 
 /**
  * Zaimea Groups SDK for PHP service provider for Laravel applications
  */
 class GroupsServiceProvider extends ServiceProvider
 {
+    use AccountsTokenChecks;
+    
     const VERSION = '1.0';
 
     /**
@@ -53,29 +56,5 @@ class GroupsServiceProvider extends ServiceProvider
             
             return new SDKManager($token);
         });
-    }
-    protected function getToken(): ?string
-    {
-        $source = config('groups_sdk.auth.token_source', 'session');
-        $key = config('groups_sdk.auth.session_key', 'zaimea_access_token');
-
-        return match ($source) {
-            'session' => session($key),
-            'cache' => $this->getTokenFromCache(),
-            default => null,
-        };
-    }
-    
-    protected function getTokenFromCache(): ?string
-    {
-        $config = config('groups_sdk.auth.cache');
-        $userId = auth()->id();
-        
-        if (!$userId) {
-            return null;
-        }
-
-        return cache()->store($config['store'] ?? 'default')
-                      ->get(($config['key_prefix'] ?? 'zaimea_token_') . $userId);
     }
 }
