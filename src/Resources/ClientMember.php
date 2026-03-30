@@ -39,7 +39,7 @@ class ClientMember extends Resource
     /**
      * Last time accessed.
      *
-     * @var Date
+     * @var string
      */
     public $accessed;
 

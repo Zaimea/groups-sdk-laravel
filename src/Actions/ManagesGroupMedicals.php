@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace ZWS\Groups\SDK\Actions;
 
-use ZWS\Groups\SDK\Resources\Record;
+use ZWS\Groups\SDK\Resources\Medical;
 use ZWS\Groups\SDK\Resources\Response;
 
 trait ManagesGroupMedicals
@@ -31,11 +31,11 @@ trait ManagesGroupMedicals
      *
      * @param  int  $groupId
      * @param  int  $medicalId
-     * @return \ZWS\Groups\SDK\Resources\Record
+     * @return \ZWS\Groups\SDK\Resources\Medical
      */
-    public function medical(int $groupId, int $medicalId): Record
+    public function medical(int $groupId, int $medicalId): Medical
     {
-        return new Record(
+        return new Medical(
             $this->get("medicals/read", ['group' => $groupId, 'medicalId' =>  $medicalId])['data'], $this
         );
     }
@@ -45,7 +45,7 @@ trait ManagesGroupMedicals
      * @param  int  $groupId
      * @param  array  $filters ['search' => 'user id / date / title']
      * @param  int  $page
-     * @return \ZWS\Groups\SDK\Resources\Record[]
+     * @return \ZWS\Groups\SDK\Resources\Medical[]
      */
     public function medicals($groupId, array $filters = [], int $page = 1)
     {
@@ -56,7 +56,7 @@ trait ManagesGroupMedicals
 
         return $this->transformCollection(
             $this->get("medicals/all", $params)['medicals'],
-            Record::class,
+            Medical::class,
             ['groupId' => $groupId]
         );
     }

@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace ZWS\Groups\SDK\Facades;
 
 use Illuminate\Support\Facades\Facade;
-
 use ZWS\Groups\SDK\SDKManager;
 
 /**

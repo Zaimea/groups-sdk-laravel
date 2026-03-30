@@ -57,7 +57,7 @@ class GroupsServiceProvider extends ServiceProvider
     protected function getToken(): ?string
     {
         $source = config('groups_sdk.auth.token_source', 'session');
-        $key = config('groups_sdk.auth.session_key', 'groups_token');
+        $key = config('groups_sdk.auth.session_key', 'zaimea_access_token');
 
         return match ($source) {
             'session' => session($key),

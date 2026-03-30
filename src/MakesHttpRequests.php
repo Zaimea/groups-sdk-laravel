@@ -85,7 +85,7 @@ trait MakesHttpRequests
         $statusCode = $response->getStatusCode();
 
         if ($statusCode < 200 || $statusCode > 299) {
-            if (config('groups_sdk.logging', true)) {
+            if (config('groups_sdk.logging', false)) {
                 if ($statusCode === 401 || $statusCode === 403) {
                     SecurityAudit::log('api.error', [
                         'status' => $statusCode,
